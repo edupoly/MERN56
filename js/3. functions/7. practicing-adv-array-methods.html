@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./products.js"></script>
+</head>
+
+<body>
+    <script>
+
+        var products = details.products;
+        console.log(products);
+        // var subArray = products.map(function (a) {
+
+        //     var discount = a.price * a.discountPercentage / 100;
+        //     var finalPrice = a.price - discount
+        //     return { title: a.title, price: a.price, brand: a.brand, category: a.category, finalPrice: finalPrice, discountPercentage: a.discountPercentage }
+        // })
+        // console.log(subArray);
+
+        var filteredArray = products.filter(function (a) {
+            if (a.category === "groceries") {
+                return true
+            }
+        })
+        var subPr = filteredArray.map(function (p) {
+            return { title: p.title, price: p.price }
+        })
+        console.log(filteredArray);
+        console.log(subPr);
+        // products.forEach(function (a) {
+        //     console.log(a.title, a.price, a.discountPercentage);
+        // })
+    </script>
+</body>
+
+</html>

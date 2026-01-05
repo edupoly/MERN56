@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./products.js"></script>
+</head>
+
+<body>
+    <script>
+
+        var students = [
+            { name: "Alice", age: 20, gender: "female", fee: 1500 },
+            { name: "Evan", age: 23, gender: "male", fee: 1600 },
+            { name: "Diana", age: 19, gender: "female", fee: 1400 },
+            { name: "Bob", age: 22, gender: "male", fee: 1550 },
+            { name: "Carlos", age: 21, gender: "male", fee: 1500 }
+        ];
+
+        var maleStudentPayment = students.filter(function (a) {
+            if (a.gender == 'male') {
+                return true
+            }
+        }).reduce(function (a, b) {
+            return a + b.fee
+        }, 0)
+        
+        // var maleStudentsPayment = maleStudent.reduce(function (a, b) {
+        //     return a + b.fee
+        // }, 0)
+
+        console.log(maleStudentPayment);
+        // var total = students.reduce(function (a, b) {
+        //     return a + b.fee
+        // }, 0)
+        // console.log(total);
+
+        // console.log(students);
+        // students.sort(function (a, b) {
+        //     if (a.age > b.age) {
+        //         return 1
+        //     }
+        //     else {
+        //         return -1
+        //     }
+        // })
+        // console.log(students);
+        // var products = details.products;
+        // console.log(products);
+
+        // var x = products.filter(function (p) {
+        //     if (p.id == 18) {
+        //         return true;
+        //     }
+        // })
+        // console.log(x[0].title);
+
+        // var y = products.find(function (p) {
+        //     if (p.id == 18) {
+        //         return true;
+        //     }
+        // })
+        // console.log(y.title);
+        // var subArray = products.map(function (a) {
+
+        //     var discount = a.price * a.discountPercentage / 100;
+        //     var finalPrice = a.price - discount
+        //     return { title: a.title, price: a.price, brand: a.brand, category: a.category, finalPrice: finalPrice, discountPercentage: a.discountPercentage }
+        // })
+        // console.log(subArray);
+
+        // var filteredArray = products.filter(function (a) {
+        //     if (a.category === "groceries") {
+        //         return true
+        //     }
+        // })
+        // var subPr = filteredArray.map(function (p) {
+        //     return { title: p.title, price: p.price }
+        // })
+        // console.log(filteredArray);
+        // console.log(subPr);
+        // products.forEach(function (a) {
+        //     console.log(a.title, a.price, a.discountPercentage);
+        // })
+    </script>
+</body>
+
+</html>

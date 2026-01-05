@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="d1">Hello World</h1>
+    <h1 class="abcd">Hello Edupoly</h1>
+    <h1 class="abcd">Hello Praveen</h1>
+    <h1 class="abcd">United States</h1>
+    <h1 class="abcd">Canada</h1>
+    <h2 class="pqr">Mexico</h2>
+    <h1 class="abcd" name="xyz">Brazil</h1>
+    <h2 class="abcd">United Kingdom</h2>
+    <h1 class="abcd">Germany</h1>
+    <h1 class="abcd" name="xyz">France</h1>
+    <h2 class="pqr">India</h2>
+    <h1 class="abcd">China</h1>
+    <h1 class="pqr">Australia</h1>
+    <script>
+
+
+        var y = document.getElementsByClassName("abcd")
+        for (var i = 0; i <= y.length - 1; i++) {
+            y[i].style.color = 'red'
+            y[i].style.backgroundColor = "lightblue"
+            // console.log(y[i].innerText);
+            // y[i].innerHTML = y[i].innerHTML + "How are you"
+        }
+
+
+    </script>
+</body>
+
+</html>

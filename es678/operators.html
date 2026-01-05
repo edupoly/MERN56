@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        var ob1 = {
+            firstname: "praveen",
+            lastname: "gubbala",
+            age: 42,
+            place: "Hyderabad",
+            gender: "Male"
+        }
+
+        var { age, ...ob1 } = ob1;
+        console.log(ob1);
+
+        // delete ob1.age;
+        // console.log(ob1);
+
+        // console.log(ob1);
+        // // console.log(...ob1);
+
+        // var { age, ...ob2 } = ob1
+        // console.log(age);
+        // console.log(ob2);
+        // var jr = [11, 22, 33, 44, 55, 66]
+        // var [a, b, ...c] = jr
+        // console.log(a);
+        // console.log(b);
+        // console.log(c);
+
+        // var ar = [10, 20, 30]
+        // var br = ar
+        // var cr = [...ar];
+        // // cr.push(ar)
+        // console.log(cr);
+        // let ar = [10, 20, 30]
+        // var br = [11, 22, 33]
+
+        // Object.freeze(ar)
+
+        // // ar.push(44)
+        // // ar = [...ar, 44]
+        // console.log(ar);
+
+        // console.log(ar + br);
+        // console.log([...ar, ...br]);
+
+        // console.log(ar);
+        // console.log(...ar);
+
+        // console.log(ar.toString());
+        // console.log(ar);
+        // console.log(ar.join(""));
+        // var cr = ar+br;
+
+
+        // var k = 2 ** 3;
+        // console.log(k);
+    </script>
+</body>
+
+</html>

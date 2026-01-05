@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        var ar = [10, 48, 18, 39, 6, 25, 3, 50, 2, 29]
+
+        var res = ar.reduce(function (a, b) {
+            console.log(a, b);
+            return a + b;
+        })
+        console.log(res);
+        
+        // var res = ar.reduce(function (a, b) {
+        //     console.log(a, b);
+        //     return a + b;
+        // }, 0)
+        // console.log(res);
+        
+        // ar.sort(function (a, b) {
+        //     if (a > b) { return 1 }
+        //     else { return -1 }
+        // })
+
+        // console.log(ar);
+
+
+        // var k = ar.every(function (a, b) {
+        //     console.log(a, b);
+        //     if (b === 4) {
+        //         return true
+        //     }
+        // })
+        // console.log(k);
+
+        // var k = ar.some(function (a, b) {
+        //     console.log(a, b);
+        //     if (b === 4) {
+        //         return true
+        //     }
+        // })
+        // console.log(k);
+
+
+        // var k = ar.find(function (a, b) {
+        //     console.log(a, b);
+        //     if (b === 4) {
+        //         return true
+        //     }
+        // })
+        // console.log(k);
+
+        // var x = ar.forEach(function (a, b) {
+        //     console.log(b);
+        //     return 'hi'
+        // })
+        // var y = ar.map(function (a, b) {
+        //     console.log(b);
+        //     return a * 2
+        // })
+        // var z = ar.filter(function (a, b) {
+        //     return b
+        // })
+        // console.log(x);
+        // console.log(y);
+        // console.log(z);
+    </script>
+</body>
+
+</html>

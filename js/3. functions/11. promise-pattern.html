@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function facto(n, cb) {
+            if (isNaN(n)) {
+                cb("Given value is not a number", null)
+            }
+            else {
+                var f = 1;
+                for (var i = n; i >= 1; i--) {
+                    f = f * i
+                }
+                cb(null, f)
+            }
+        }
+        facto(6, function (err, res) {
+            if (err) {
+                console.error(err)
+            }
+            else {
+                console.log(res);
+            }
+        })
+
+        function div(a, b) {
+            if (b === 0) {
+                return Promise.reject("zero cannot be denominator")
+            }
+            else {
+                return Promise.resolve(a / b)
+            }
+        }
+        div(23, 4)
+            .then(function (res) { console.log(res); })
+            .catch(function (err) { console.log(err) })
+
+        div(4, 0)
+            .then(function (res) { console.log(res); })
+            .catch(function (err) { console.error(err); })
+    </script>
+</body>
+
+</html>
+<!-- 
+    try catch
+    callback based error handling
+    promise based
+-->

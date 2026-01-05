@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <table border="2">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Protein</th>
+                <th>Carbohydrataes</th>
+                <th>Vitamins</th>
+            </tr>
+        </thead>
+        <tbody id="d1">
+
+        </tbody>
+    </table>
+    <script>
+        const fruits = [
+            { name: 'Apple', protein: 0.3, carbohydrates: 13.8, vitamins: ['C', 'K', 'B6'] },
+            { name: 'Banana', protein: 1.1, carbohydrates: 22.8, vitamins: ['B6', 'C', 'Manganese'] },
+            { name: 'Orange', protein: 0.9, carbohydrates: 11.8, vitamins: ['C', 'Folate'] },
+            { name: 'Strawberry', protein: 0.8, carbohydrates: 7.7, vitamins: ['C', 'Folate'] },
+            { name: 'Mango', protein: 0.8, carbohydrates: 14.0, vitamins: ['A', 'C'] },
+            { name: 'Kiwi', protein: 1.1, carbohydrates: 14.7, vitamins: ['C', 'K', 'E'] },
+            { name: 'Avocado', protein: 2.0, carbohydrates: 8.5, vitamins: ['K', 'C', 'B5'] },
+            { name: 'Blueberry', protein: 0.7, carbohydrates: 14.5, vitamins: ['C', 'K', 'E'] },
+            { name: 'Pineapple', protein: 0.5, carbohydrates: 13.1, vitamins: ['C', 'B1'] },
+            { name: 'Grapes', protein: 0.6, carbohydrates: 17.0, vitamins: ['C', 'K'] },
+            { name: 'Cherry', protein: 1.0, carbohydrates: 12.0, vitamins: ['A', 'C'] }
+        ];
+        fruits.forEach(function (a) {
+            var ntr = document.createElement("tr")
+            var nametd = document.createElement('td')
+            nametd.innerHTML = a.name
+            var protinetd = document.createElement("td")
+            protinetd.innerHTML = a.protein
+            var carbstd = document.createElement("td")
+            carbstd.innerText = a.carbohydrates;
+            var vitaminstd = document.createElement("td")
+            vitaminstd.innerHTML = a.vitamins
+            ntr.appendChild(nametd)
+            ntr.appendChild(protinetd)
+            ntr.appendChild(carbstd)
+            ntr.appendChild(vitaminstd)
+            console.log(ntr);
+            document.getElementById("d1").appendChild(ntr)
+        })
+    </script>
+</body>
+
+</html>

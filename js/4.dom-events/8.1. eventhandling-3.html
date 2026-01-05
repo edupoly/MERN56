@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button id="d1">lets see another event binding mechanism</button>
+    <script>
+        var el = document.getElementById("d1")
+        //using addEventListeners
+        el.addEventListener("click", function (e) {
+            // alert("HEllo")
+            console.log(e);
+        })
+
+
+        // using element object eventhandlers
+        // el.onclick = function () {
+        //     alert("Hello")
+        // }
+
+
+    </script>
+</body>
+
+</html>

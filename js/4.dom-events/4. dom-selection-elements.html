@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="d1">Hello World</h1>
+    <h1 class="abcd">Hello Edupoly</h1>
+    <h1 class="abcd">Hello Praveen</h1>
+    <h1 class="abcd">United States</h1>
+    <h1 class="abcd">Canada</h1>
+    <h2 class="pqr">Mexico</h2>
+    <h1 class="abcd" name="xyz">Brazil</h1>
+    <h2 class="abcd">United Kingdom</h2>
+    <h1 class="abcd">Germany</h1>
+    <h1 class="abcd" name="xyz">France</h1>
+    <h2 class="pqr">India</h2>
+    <h1 class="abcd">China</h1>
+    <h1 class="pqr">Australia</h1>
+    <script>
+
+        var x = document.getElementById("d1")
+        console.log(x);
+
+        var y = document.getElementsByClassName("abcd")
+        console.log(y);
+
+        var z = document.getElementsByTagName("h2")
+        console.log(z);
+
+        var p = document.getElementsByName("xyz")
+        console.log(p);
+
+        var q = document.querySelectorAll(".pqr")
+        console.log(q);
+
+        var r = document.querySelector("h2")
+        console.log(r);
+
+
+    </script>
+</body>
+
+</html>

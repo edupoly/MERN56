@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>
+        <span id="h"></span>:<span id="m"></span>:<span id="s"></span>
+    </h1>
+    <script>
+        console.log(new Date());
+        var d1 = "03-23-1984"
+        var d2 = "03-28-1984"
+
+        console.log(Date.now());
+
+        var d1TimeStamp = new Date(d1)
+        console.log(d1TimeStamp.getTime());
+        var d2TimeStamp = new Date(d2)
+        console.log(d2TimeStamp.getTime());
+        console.log((d2TimeStamp - d1TimeStamp) / (1000 * 60 * 60 * 24));
+
+
+        // setInterval(function () {
+        //     var x = new Date();
+        //     var hrs = x.getHours();
+        //     document.getElementById("h").innerText = hrs;
+        //     var mins = x.getMinutes();
+        //     document.getElementById("m").innerText = mins;
+        //     var seconds = x.getSeconds();
+        //     document.getElementById("s").innerText = seconds;
+        // }, 100)
+    </script>
+</body>
+
+</html>

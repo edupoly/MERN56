@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        var p = add(10, 20)
+        console.log(p);
+
+        //function decleations vs function expr
+        function add(a, b) {
+            return a + b;
+        }
+        var x = add(100, 230)
+        console.log(x);
+
+        console.log(mul);
+        // var q = mul(13, 15)
+        // console.log(q);
+
+        //function expressions //function literals
+        var mul = function (a, b) {
+            return a * b
+        }
+        console.log(mul);
+
+        var r = mul(17, 14)
+        console.log(r);
+
+
+    </script>
+</body>
+
+</html>
+<!-- 
+    1. anonymous functions
+    2. first-class functions
+-->

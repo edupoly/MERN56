@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        var employee = {
+            firstname: "rahul",
+            lastname: "reddy",
+            age: 32,
+            gender: "male",
+            address: {
+                hno: 123,
+                street: 'edo oka street',
+                pincode: 542453,
+                city: 'Hyderabad'
+            },
+            courses: ['devops', 'aws', 'reactjs']
+        }
+        var { age, firstname, lastname: ln, address: { hno, pincode }, courses: [c1, , r] } = employee;
+
+        console.log(age);
+        console.log(firstname);
+        console.log(ln);
+        console.log(hno);
+        console.log(pincode);
+        console.log(c1);
+        console.log(r);
+
+        // console.log(lastname);
+        // var ar = [10, 20, 30, 23, 14, 16, 19]
+
+        // var x = 400;
+        // var y = 300;
+
+        // [x, y] = [y, x]
+        // // [x,y] = [300,400]
+        // console.log(x);
+        // console.log(y);
+
+        // var [a, , b, ...x] = ar;
+        // console.log(b);
+        // console.log(x);
+        // var a = ar[0]
+        // var [b, c] = ar;//destructuring(js)//unpacking(python)
+        // console.log(b);
+    </script>
+</body>
+
+</html>

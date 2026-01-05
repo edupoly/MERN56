@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <button onclick="console.log(event.timeStamp);">Click Me!!</button> -->
+    <!-- <h1>Hello Edupoly</h1>
+    <button onclick="abc()">Click ME re!!</button> -->
+    <input type="text" onkeyup="xyz(event)">
+
+    <h1 id="d4"></h1>
+    <script>
+
+        function xyz(ev) {
+            var k = ev.target;
+            console.dir(k.value);
+            document.getElementById("d4").innerText = k.value
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        function pqr() {
+            document.getElementById("d4").innerText = "typing...."
+        }
+        function abc() {
+            alert('hi')
+            console.log("Hello")
+        }
+    </script>
+</body>
+
+</html>
+<!-- 
+    event
+    eventlistner
+    eventhandler
+    eventobject
+-->
+<!-- 
+    1. mouse events
+        click,dblclick,mouseover,mouseout,mousemove
+        onclick,ondblclick,onmouseover,onmouseout,onmousemove
+    2. keyboard events
+        keypress,keydown,keyup
+    3. focus events
+        focus,blur,change
+    4. form event
+        submit
+    5. window events
+        close,open,resize,maximise,minimize
+    6. XMLHttpRequest events
+
+-->

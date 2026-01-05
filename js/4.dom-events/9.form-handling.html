@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <h1 name="xyz">Hello Edupoly</h1>
+    <button onclick="abc()">Show h1 content</button> -->
+
+    <!-- <input type="text" size="1" maxlength="1" name="otp">
+    <input type="text" size="1" maxlength="1" name="otp">
+    <input type="text" size="1" maxlength="1" name="otp">
+    <input type="text" size="1" maxlength="1" name="otp">
+    <input type="text" size="1" maxlength="1" name="otp">
+    <input type="text" size="1" maxlength="1" name="otp">
+    <hr> -->
+    <form onsubmit="showData(event)" name="studentForm">
+        <input type="text" name="firstname">
+        <br>
+        <input type="text" name="lastname">
+        <br>
+        <input type="password" name="pwd">
+        <br>
+        <input type="password" name="cpwd" onblur="confirmPwd()">
+        <br>
+        <label for="">Gender</label>
+        <input type="radio" name="gen" value="male">:Male
+        <input type="radio" name="gen" value="female">:Female
+        <input type="radio" name="gen" value="others">:Others
+        <br>
+        <input type="checkbox" name="tech" value="rjs">:ReactJS
+        <input type="checkbox" name="tech" value="ajs">:Angular
+        <input type="checkbox" name="tech" value="njs">:NodeJS
+        <br>
+        <button>Show Details</button>
+    </form>
+    <script>
+            function showData(ev) {
+                        ev.preventDefault();
+                        document.studentForm.tech.forEach(function(el){
+                            if(el.checked){
+                                console.log(el.value);
+                            }
+                        })
+                        // console.log(document.studentForm.gen.value);
+                        //2. using document.formName.inputName.value
+                        // var x = document.studentForm.firstname.value
+                        // console.log(x);
+            }
+            // 1. using getElementsByName
+            // var x = document.getElementsByName("firstname")
+
+
+        // var i = 0;
+        // var otpinputs = document.getElementsByName('otp')
+        // otpinputs.forEach(function (el) {
+        //     // el.onkeyup = gotonext
+        //     el.addEventListener("keyup", gotonext)
+        // })
+        // // console.log(otpinputs);
+        // function gotonext(ev) {
+        //     console.log(ev.target.value);
+        //     var re = /[0-9]/;
+        //     if (re.test(ev.target.value) && i <= 4) {
+        //         console.log("lopaliki vachindroy", ev.target.value);
+        //         i++;
+        //         otpinputs[i].focus();
+        //     }
+
+        // }
+        // function confirmPwd() {
+        //     var p1 = document.studentForm.pwd.value
+        //     var p2 = document.studentForm.cpwd.value
+        //     if (p1 == p2) {
+        //         alert("yes")
+        //     }
+        //     else {
+        //         alert("please use the same password")
+        //     }
+        // }
+        
+
+        // function abc() {
+        //     // console.log(document.xyz);//undefined
+        //     console.log(document.getElementsByName('xyz')[0].innerHTML);
+        // }
+
+    </script>
+</body>
+
+</html>

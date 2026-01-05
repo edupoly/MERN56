@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        class Enquiry {
+            phoneNumber;
+            emailID;
+            name;
+            course;
+            fee = {
+                totalFee: 35000,
+                addPayment: []
+            };
+            constructor(n, e, p, c, f) {
+                this.name = n;
+                this.emailID = e;
+                this.phoneNumber = p;
+                this.course = c;
+                this.fee.totalFee = f
+            }
+            remarks = [];
+            addRemarks(remark) {
+                this.remarks.push(remark)
+            }
+            updateFee(feeDetails) {
+                this.fee.addPayment.push(feeDetails)
+            }
+            getFeeDetails() {
+                return {
+                    totalFee: this.fee.totalFee,
+                    pendingFee: this.fee.totalFee - this.fee.totalFee.reduce((a, b) => a + b, 0)
+                }
+            }
+        }
+        // var name = prompt("enter your name")
+        // var emailId = prompt("enter your emailId")
+        // var phoneNumber = prompt("enter your phoneNumber")
+        // var course = prompt("enter your course")
+        // var fee = prompt("enter your fee")
+
+        var s1 = new Enquiry(name = "vasundhara", emailId = "vasu@gmail.com", phoneNumber = 3322, course = "MERN", fee = 34000)
+        s1.addRemarks("Im on bike, call me evening")
+        s1.addRemarks("Im happy with the demo, i will join")
+        console.log(s1);
+
+        var s2 = new Enquiry(name = "shankar", emailID = "shan@gmail.com", phoneNumber = 4455, course = 'MERN', fee = 3200)
+        s2.addRemarks("I want only praveen sir class")
+        console.log(s2);
+
+        var s3 = new Enquiry(name = "Sai")
+        console.log(s3);
+    </script>
+</body>
+
+</html>
+<!-- 
+1. Encapsulation
+2. Abstraction
+3. Polymorphism
+4. Inheritance
+this is pointing to the current object
+-->
+<!-- 
+    JS is not Object Oriented 
+    Object Based
+-->

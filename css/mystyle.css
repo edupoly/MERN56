@@ -1,0 +1,91 @@
+body {
+            margin: 0px;
+        }
+*{
+    font-family: sans-serif;
+}
+h1{
+    font-family: sans-serif;
+}
+
+table,td,th{
+    border: 1px solid;
+    padding:10px;
+    border-collapse: collapse;
+}
+tr:hover{
+    background: lightgray;
+}
+tr:nth-child(3n+1){
+    background-color: lightblue;
+}
+tr:nth-child(3n+2){
+    background-color: rgb(206, 237, 248);
+}
+tr:nth-child(3n+3){
+    background-color: rgb(233, 244, 249);
+}
+thead tr{
+    color:red;
+}
+thead tr th{
+    padding:10px;
+}
+td{
+    text-align: center;
+}
+td:first-child{
+    text-align: left;
+}
+td:last-child{
+    text-align: right;
+}
+thead tr th:last-child{
+    text-align: right;
+}
+/* h1:first-of-type{
+    color:red;
+} */
+/* h1:nth-child(2n+1){
+    color:red;
+} */
+
+h1:hover{
+    color:green;
+}
+
+.mybox {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 300px;
+    border: 2px solid;
+}
+
+.naistam {
+    width: 250px;
+    height: 40px;
+    border: 1px solid;
+    box-shadow: 1px 2px 5px 1px rgb(184, 183, 183);
+}
+
+ul li>h4{
+    color:red
+}
+h1+h2{
+    color:red;
+}
+
+input[type="password"]{
+    border:2px solid red;
+}
+p::first-line{
+    font-size: 40px;
+}
+p.pqr{
+    color:red;
+}
+p[class="ijk"]{
+    background-color: lightblue;
+}

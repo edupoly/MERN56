@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <ul id="d1">
+
+    </ul>
+    <ul id="d2">
+
+    </ul>
+    <script>
+        var fruits = ['banana', 'mango', 'watermelon', 'orange', 'jamkai', 'bathakai', 'sapota', 'panasakai']
+
+        fruits.forEach(function (a, i) {
+            var nli1 = document.createElement("li")
+            nli1.innerHTML = fruits[i]
+            document.getElementById("d1").appendChild(nli1)
+        })
+
+
+        var sweets = ['gulabjam', 'dublekameeta', 'kesari', 'payasam'];
+
+    </script>
+</body>
+
+</html>

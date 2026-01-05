@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <img id='d1' src="" alt="image loads here" style="border:2px solid;width:300px;height:300px">
+    <br>
+    <button onclick="nextImg()">Next</button>
+    <script>
+        var ar = [
+            "https://images.all-free-download.com/images/thumbjpg/orange_crush_514795.jpg",
+            "https://png.pngtree.com/thumb_back/fh260/background/20210526/pngtree-green-leaves-in-the-park-photo-300-dpi-image_721035.jpg",
+            "https://images.all-free-download.com/images/thumbjpg/ice_tree_514496.jpg"
+        ];
+        var i = 0
+        document.getElementById("d1").src = ar[i]
+        function nextImg() {
+            i == ar.length - 1 ? i = 0 : i++;
+            document.getElementById("d1").src = ar[i]
+        }
+        // setInterval(function () {
+        //     i == ar.length - 1 ? i = 0 : i++;
+        //     document.getElementById("d1").src = ar[i]
+        // }, 2000)
+    </script>
+</body>
+
+</html>

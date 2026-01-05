@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        console.log(Object);
+        console.dir(Object);
+
+        const products = [
+            { title: "Wireless Headphones", price: 129.99, discount: 15, category: "Electronics" },
+            { title: "Hardcover Notebook", price: 19.5, discount: 5, category: "Sports" },
+            { title: "Cotton T-Shirt", price: 25.0, discount: 10, category: "Clothing" },
+            { title: "Ceramic Mug Set", price: 34.75, discount: 20, category: "Home" },
+            { title: "Yoga Mat", price: 45.0, discount: 12, category: "Sports" },
+            { title: "Fitness Tracker", price: 89.99, discount: 10, category: "Electronics" },
+            { title: "Running Shoes", price: 120.0, discount: 25, category: "Clothing" },
+            { title: "Bluetooth Speaker", price: 59.99, discount: 18, category: "Electronics" },
+            { title: "Stainless Steel Water Bottle", price: 29.95, discount: 5, category: "Home" },
+            { title: "LED Desk Lamp", price: 39.5, discount: 15, category: "Home" },
+            { title: "Organic Face Cream", price: 24.99, discount: 8, category: "Beauty" },
+            { title: "Children's Puzzle Toy", price: 14.5, discount: 20, category: "Toys" },
+            { title: "Hardcover Cookbook", price: 27.0, discount: 10, category: "Books" },
+            { title: "Camping Hammock", price: 49.99, discount: 30, category: "Outdoors" }
+        ];
+
+        var k = Object.groupBy(products, ({ category }) => {
+            console.log(category);
+            return category
+        })
+        var p = Object.keys(k)
+        console.log(p);
+        // var ob1 = {
+        //     firstname: "gauri",
+        //     age: 34,
+        //     gender: "female",
+        //     place: "Hyd"
+        // }
+        // // var k = Object.keys(ob1)
+        // // var k = Object.values(ob1)
+        // var k = Object.entries(ob1)
+        // console.log(k);
+        // var ar = [10, 20, 30]
+        // const br = [10, 20, 30]
+        // Object.freeze(br)
+        // Object.seal(br)
+        // br[1] = 'ravi'
+        // console.log(br);
+        // br.push(45)
+        // // br.splice(1, 1)
+        // console.log(br);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <style>
+        .boy {
+            background-color: lightblue;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+        }
+
+        .girl {
+            background-color: lightcoral;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="d1"></div>
+
+    <script type="text/babel">
+        var maleImg = "https://img.freepik.com/free-vector/smiling-redhaired-boy-illustration_1308-176664.jpg?semt=ais_hybrid&w=740&q=80"
+        var femaleImg = "https://cdn4.vectorstock.com/i/1000x1000/67/08/young-female-avatar-cartoon-beautiful-girl-vector-45746708.jpg"
+        const users = [
+            { gender: 'male', age: 30, fullName: 'John Doe', country: 'USA' },
+            { gender: 'female', age: 24, fullName: 'Jane Smith', country: 'Canada' },
+            { gender: 'female', age: 29, fullName: 'Alice Brown', country: 'Australia' },
+            { gender: 'male', age: 45, fullName: 'Peter Jones', country: 'UK' },
+            { gender: 'male', age: 38, fullName: 'Michael Green', country: 'Germany' },
+            { gender: 'male', age: 50, fullName: 'David Black', country: 'Spain' },
+            { gender: 'female', age: 33, fullName: 'Sarah White', country: 'France' },
+            { gender: 'female', age: 22, fullName: 'Emily Davis', country: 'USA' },
+            { gender: 'male', age: 41, fullName: 'Chris Wilson', country: 'Canada' },
+            { gender: 'female', age: 27, fullName: 'Olivia Taylor', country: 'UK' }
+        ];
+        var usertable = <table border="2">
+            {
+                users.map((user) => {
+                    return (<tr className={user.gender == 'male' ? 'boy' : 'girl'}>
+                        <td>{user.fullName}</td>
+                        <td>{user.country}</td>
+                        <td>{user.age}</td>
+                        <td>{user.gender}</td>
+                        <td>
+                            <img width="50" src={user.gender == "male" ? maleImg : femaleImg} alt="" />
+                        </td>
+                    </tr>)
+                })
+            }
+        </table>
+        ReactDOM.render(usertable, document.getElementById('d1'))
+    </script>
+</body>
+
+</html>
+<!-- 
+
+
+-->
+<!-- 
+    React is a library which create User Interface(generate UI)
+-->

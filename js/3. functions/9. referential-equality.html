@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        var a = 199;
+        var b = 344;
+
+        b = 677;
+
+        var ar = [40, 50]
+        var br = [10, 20]
+        var cr = ar;
+
+        const dr = [11, 22, 33, 44]
+        dr[2] = 55
+
+        Object.freeze(dr)
+        dr[2] = 99;
+        console.log(dr);
+
+        // dr = [44, 55, 17]
+        console.log(a == b);
+        console.log(ar == br);
+
+        // == is referntial equality
+
+        // literals
+        // value type literals
+        100, "vinay", false
+        // reference type literals
+        [10, 20], { firstname: "sahiti" }, function abc() { }
+
+
+        var ar = [10, 20, 33, 41, 50, 65]
+
+        // //while
+        // let i = 0;
+        // while (i <= ar.length - 1) {
+        //     console.log(ar[i]);
+        //     i++;
+        // }
+        var sum = 0;
+        for (let j = 0; j <= ar.length - 1; j++) {
+            sum = sum + ar[j]
+        }
+        console.log(sum);
+        // console.log(ar[parseInt(ar.length / 2)]);
+
+        // console.log(ar[ar.length - 1]);
+
+        // console.log(ar.length / 2);
+
+
+
+        // var a = 100;
+        // var b = 100;
+        // console.log(a == b);//true
+
+        // var ar = [10, 20]
+        // var br = [10, 20]
+        // console.log(ar == br);//false
+
+        // var ob1 = {
+        //     firstname: "praveen"
+        // }
+        // var ob2 = {
+        //     firstname: "praveen"
+        // }
+        // console.log(ob1 == ob2);
+
+
+        // var ob3 = ob2;
+        // console.log(ob2 == ob3);//referential equality
+
+        // function abc() {
+        //     return 100
+        // }
+
+        // function xyz() {
+        //     return 100
+        // }
+
+        // console.log(abc == xyz);
+        // console.log(abc() == xyz());
+
+    </script>
+</body>
+
+</html>

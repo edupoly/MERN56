@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+
+<body>
+    <h1>Hello Praveen</h1>
+    <div id="d1"></div>
+    <div id="d2"></div>
+    <div id="d3"></div>
+    <ul id="d4">
+
+    </ul>
+    <div id="d5"></div>
+    <script type="text/babel">
+
+        var nh1 = document.createElement("h1")
+        nh1.innerText = "Hello Edupoly"
+        nh1.style.color = "red"
+        document.getElementById("d1").appendChild(nh1)
+
+        var rh1 = React.createElement("h1", { style: { color: "green" } }, "Hello ReactJS")
+        ReactDOM.render(rh1, document.getElementById("d2"))
+
+        var jsxh1 = <h1 style={{ color: "orange" }}>Hello JSX</h1>
+        ReactDOM.render(jsxh1, document.getElementById("d3"))
+
+        var heroines = ["Genny", "Anushka", "Sreeleela", "Rashmika"]
+        heroines.forEach(function (h) {
+            var nli = document.createElement("li")
+            nli.innerText = h
+            document.getElementById("d4").appendChild(nli)
+        })
+
+        var hul = <ul>
+            {
+                heroines.map(function (h) {
+                    return <li>{h}</li>
+                })
+            }
+        </ul>
+        ReactDOM.render(hul, document.getElementById("d5"))
+    </script>
+</body>
+
+</html>
+<!-- 
+    React is a library which create User Interface(generate UI)
+-->
