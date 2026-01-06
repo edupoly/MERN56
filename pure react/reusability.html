@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <style>
+        .abcd {
+            color: rgb(238, 0, 255);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="d1"></div>
+
+    <script type="text/babel">
+        function Edupoly() {
+            return <h1>Edupoly Solutions Private Ltd</h1>
+        }
+        function X() {
+            return <h1>Hello Edupoly</h1>
+        }
+        var y = <div>
+            <X></X>
+            <X></X>
+            <Edupoly></Edupoly>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat magnam possimus dolorum officia accusamus ex saepe omnis soluta. Accusantium inventore molestiae asperiores voluptates aspernatur laboriosam dicta alias praesentium quibusdam eveniet?</p>
+        </div>
+        ReactDOM.render(y, document.getElementById('d1'))
+    </script>
+</body>
+
+</html>
+<!-- 
+    React is a library which create User Interface(generate UI)
+-->
